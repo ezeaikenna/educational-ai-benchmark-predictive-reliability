@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this computational reproducibility package, please cite the accompanying study and the source dataset."
+title: "Computational Reproducibility Package for Auditing Predictive Reliability and Subgroup Performance in a Public Educational AI Benchmark"
+type: software
+authors:
+  - family-names: Ezea
+    given-names: Leonard Ikenna
+    affiliation: Department of Computer Science/Informatics, Alex Ekwueme Federal University Ndufu-Alike, Nigeria
+    orcid: "https://orcid.org/0009-0006-1086-7646"

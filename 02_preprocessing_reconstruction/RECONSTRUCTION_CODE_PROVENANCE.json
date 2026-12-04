@@ -1,0 +1,8 @@
+{
+  "file": "pre_processing_reconstruction.py",
+  "classification": "First-party preprocessing reconstruction script for the accompanying study; not part of the upstream third-party source snapshot.",
+  "sha256": "5dae970d57969a877ee65bbf15d854a01aebc8cd918fb850db0e05970b2eac64",
+  "third_party_source_snapshot": "third_party/upstream_benchmark_source_v4/",
+  "licence_status": "MIT License applies to this first-party file; see LICENSE_FIRST_PARTY_MIT.txt for the exact scope.",
+  "upstream_commit": "Not claimed; the original source snapshot is tied to the archived Zenodo Version 4 payload, not a verified Git commit."
+}

@@ -1,0 +1,4 @@
+# Direct third-party dependencies recorded for raw-to-prepared reconstruction.
+# Does not install the original benchmark src/ package; see ENVIRONMENT_AND_REPRODUCTION.md.
+numpy==2.4.6
+pandas==2.2.3

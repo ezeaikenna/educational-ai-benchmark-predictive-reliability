@@ -1,0 +1,8 @@
+# Exact package versions were not present in the archived original-script environment record.
+# These are direct third-party imports; versions are intentionally not guessed.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+xgboost

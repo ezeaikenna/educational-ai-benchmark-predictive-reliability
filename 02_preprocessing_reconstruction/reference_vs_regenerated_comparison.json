@@ -1,0 +1,4090 @@
+{
+  "merged.csv": {
+    "reference_file": "merged.csv",
+    "reference_sha256": "408f3d675c5b1be759c3052e18545342b9777badbfc1c6df510c6c8433205550",
+    "regenerated_sha256": "88838ac8674626e90117fe9b09c0526ed1a10ca402ebaf8a213e9d72ae722b6e",
+    "byte_identical": false,
+    "reference_shape": [
+      80174,
+      147
+    ],
+    "regenerated_shape": [
+      80174,
+      147
+    ],
+    "same_shape": true,
+    "same_column_order": true,
+    "absolute_tolerance": 1e-12,
+    "numeric_cells_with_nonzero_roundoff": 0,
+    "numeric_cells_outside_tolerance": 0,
+    "non_numeric_cells_different": 0,
+    "missingness_cells_different": 0,
+    "maximum_absolute_numeric_difference": 0.0,
+    "within_tolerance": true,
+    "column_results": {
+      "id_student": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_gender": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_birth_year": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_is_living_with_mother": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_is_living_with_father": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_is_living_with_siblings": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_is_living_with_other_relatives": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_has_repeated": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_skips": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_homeworks_day_per_week": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_extent_of_teachers_affinity": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_birth_country": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_nazionality_country": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_weight": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_computer_usage": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_internet_usage": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_work_with_teachers": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_materials_in_class": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_evaluations": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_extent_of_teacher_performance": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_extent_of_class_env": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_extent_of_classmates_affinity": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_extent_of_school_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_extent_of_math_affinity": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_extent_of_reading_affinity": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_gender": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "p_number_of_abroad_students_country_no_spanish": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_abroad_students_country_spanish": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_teachers_1_education": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_mandatory_teachers_2_education": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_teachers_in_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_teachers_1_education_more_5_years": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_mandatory_teachers_2_education_more_5_years": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_percentage_of_teachers_changed_school_last_year": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_attitude_teacher_training_courses": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_random": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_subjects": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_other": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_alphabet": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_gender": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_language": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_performance": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_homogeneity": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_heterogeneity": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_satisfaction_students_results": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_expected_students_results": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_students_improvement_expectation": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_school_teacher_training_plan": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "p_school_teacher_training_plan_main_theme": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_years_of_teaching": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_years_in_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_years_as_principal": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_years_as_principal_in_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_class_hours_per_week": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_principlas_10_years": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_students": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_groups": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_preschool_students": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_preschool_groups": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_primary_students": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_primary_groups": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_agreement": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_factors_limiting_effectiveness": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_inconveniences": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_management": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_problems": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_groups_evaluated_grade": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_island": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "p_number_of_school_tech_resources": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_public_or_private": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "p_rate_4_grade_mandatory_2_education_students_different_nationality": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_rate_3_grade_mandatory_2_education_students_different_nationality": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_rate_6_grade_mandatory_2_education_students_different_nationality": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_respondent": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_number_of_people_in_household": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_mother_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_father_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_mother_education_level": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_father_education_level": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_mother_employment_status": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_father_employment_status": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_mother_place_of_birth": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_father_place_of_birth": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_student_place_of_birth": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_degree_of_years_in_spanish_education_system": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_language_spoken_at_home": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_degree_of_start_schooling_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_number_of_tech_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_extent_of_books_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_visits_in_school_by_mother": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_visits_in_school_by_father": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_has_been_recommended_school": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_number_of_homework_hours_a_week": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_parental_education_expectations": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_mother_occupation": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_father_occupation": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_number_of_children_in_household": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_type_of_family_unit": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_monthly_household_income": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_ESCS": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_books_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_tech_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_see_adult_read": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_extent_of_interest_in_interview": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_support_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_parent_involved_in_school_activities": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_extent_of_family_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_extent_of_teacher_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_gender": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "t_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_years_as_teacher": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_years_in_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_has_taught_same_group_last_two_years": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "t_number_of_students_in_group": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_students_disadvanteged_economic_situation": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_foreign_students_speaking_spanish": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_foreign_students_not_speaking_spanish": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_teaching_hours_per_week": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_average_explanation_time": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_degree_of_individual_training_incidence": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_seat_configuration": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_behaviour_problems_solution": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "t_number_of_meetings_with_families": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_is_enrolled_in_school_training_plan": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_training_hours_last_six_years": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_training_hours_ceu_offer": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_main_topic_of_pfc": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_evaluation_variety": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_pfc_incidence": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_work_hampered": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_family_interest": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_family_support": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_work_facilitated_by_management": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_positive_relationships": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_special_attention_students": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_student_involvement_during_class": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_teaching_methods_variety": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_opinion_on_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_class_behaviour": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_resource_variety": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_good_work_by_non_teachers": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_individual_training_topics": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_subjects_taught": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_satisfaction_job_and_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_results_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      }
+    }
+  },
+  "normalized.csv": {
+    "reference_file": "normalized.csv",
+    "reference_sha256": "bfccf24a7df2cf1c7fcb60df9487c5d8b5d5e4d1a948d4b8dd1bc52f7890b3e7",
+    "regenerated_sha256": "54dcee58432b161d0af324fda0a3c81a335fc2e5af98457ee85e75841688494d",
+    "byte_identical": false,
+    "reference_shape": [
+      80174,
+      147
+    ],
+    "regenerated_shape": [
+      80174,
+      147
+    ],
+    "same_shape": true,
+    "same_column_order": true,
+    "absolute_tolerance": 1e-12,
+    "numeric_cells_with_nonzero_roundoff": 170124,
+    "numeric_cells_outside_tolerance": 0,
+    "non_numeric_cells_different": 0,
+    "missingness_cells_different": 0,
+    "maximum_absolute_numeric_difference": 3.3306690738754696e-16,
+    "within_tolerance": true,
+    "column_results": {
+      "id_student": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_gender": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_birth_year": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_is_living_with_mother": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_is_living_with_father": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_is_living_with_siblings": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_is_living_with_other_relatives": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_has_repeated": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_skips": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_homeworks_day_per_week": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_extent_of_teachers_affinity": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_birth_country": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_nazionality_country": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_weight": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_computer_usage": {
+        "type": "numeric",
+        "different_numeric_cells": 10975,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_internet_usage": {
+        "type": "numeric",
+        "different_numeric_cells": 8383,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_work_with_teachers": {
+        "type": "numeric",
+        "different_numeric_cells": 700,
+        "outside_tolerance": 0,
+        "max_abs_difference": 2.220446049250313e-16,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_materials_in_class": {
+        "type": "numeric",
+        "different_numeric_cells": 13884,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_evaluations": {
+        "type": "numeric",
+        "different_numeric_cells": 14748,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_teacher_performance": {
+        "type": "numeric",
+        "different_numeric_cells": 420,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_class_env": {
+        "type": "numeric",
+        "different_numeric_cells": 8011,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_classmates_affinity": {
+        "type": "numeric",
+        "different_numeric_cells": 19243,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_school_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 3611,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_math_affinity": {
+        "type": "numeric",
+        "different_numeric_cells": 14,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_reading_affinity": {
+        "type": "numeric",
+        "different_numeric_cells": 5786,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "p_gender": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "p_number_of_abroad_students_country_no_spanish": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_abroad_students_country_spanish": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_teachers_1_education": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_mandatory_teachers_2_education": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_teachers_in_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_teachers_1_education_more_5_years": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_mandatory_teachers_2_education_more_5_years": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_percentage_of_teachers_changed_school_last_year": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_attitude_teacher_training_courses": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_random": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_subjects": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_other": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_alphabet": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_gender": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_language": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_performance": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_homogeneity": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_heterogeneity": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_satisfaction_students_results": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_expected_students_results": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_students_improvement_expectation": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_school_teacher_training_plan": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "p_school_teacher_training_plan_main_theme": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_years_of_teaching": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_years_in_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_years_as_principal": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_years_as_principal_in_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_class_hours_per_week": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_principlas_10_years": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_students": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_groups": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_preschool_students": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_preschool_groups": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_primary_students": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_primary_groups": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_agreement": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_factors_limiting_effectiveness": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_inconveniences": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_management": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_problems": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_groups_evaluated_grade": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_island": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "p_number_of_school_tech_resources": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_public_or_private": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "p_rate_4_grade_mandatory_2_education_students_different_nationality": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_rate_3_grade_mandatory_2_education_students_different_nationality": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_rate_6_grade_mandatory_2_education_students_different_nationality": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_respondent": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_number_of_people_in_household": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_mother_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_father_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_mother_education_level": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_father_education_level": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_mother_employment_status": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_father_employment_status": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_mother_place_of_birth": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_father_place_of_birth": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_student_place_of_birth": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_degree_of_years_in_spanish_education_system": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_language_spoken_at_home": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_degree_of_start_schooling_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_number_of_tech_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_extent_of_books_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_visits_in_school_by_mother": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_visits_in_school_by_father": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_has_been_recommended_school": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_number_of_homework_hours_a_week": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_parental_education_expectations": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_mother_occupation": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_father_occupation": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_number_of_children_in_household": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_type_of_family_unit": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_monthly_household_income": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_ESCS": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_books_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 13002,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_tech_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_see_adult_read": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_extent_of_interest_in_interview": {
+        "type": "numeric",
+        "different_numeric_cells": 4584,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_support_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 1032,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_parent_involved_in_school_activities": {
+        "type": "numeric",
+        "different_numeric_cells": 97,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "f_extent_of_family_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 2571,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.1102230246251565e-16,
+        "missingness_differences": 0
+      },
+      "f_extent_of_teacher_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 1,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.1102230246251565e-16,
+        "missingness_differences": 0
+      },
+      "t_gender": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "t_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_years_as_teacher": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_years_in_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_has_taught_same_group_last_two_years": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "t_number_of_students_in_group": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_students_disadvanteged_economic_situation": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_foreign_students_speaking_spanish": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_foreign_students_not_speaking_spanish": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_teaching_hours_per_week": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_average_explanation_time": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_degree_of_individual_training_incidence": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_seat_configuration": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_behaviour_problems_solution": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "t_number_of_meetings_with_families": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_is_enrolled_in_school_training_plan": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_training_hours_last_six_years": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_training_hours_ceu_offer": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_main_topic_of_pfc": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_evaluation_variety": {
+        "type": "numeric",
+        "different_numeric_cells": 9590,
+        "outside_tolerance": 0,
+        "max_abs_difference": 2.220446049250313e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_pfc_incidence": {
+        "type": "numeric",
+        "different_numeric_cells": 9400,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_work_hampered": {
+        "type": "numeric",
+        "different_numeric_cells": 282,
+        "outside_tolerance": 0,
+        "max_abs_difference": 2.220446049250313e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_family_interest": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_family_support": {
+        "type": "numeric",
+        "different_numeric_cells": 14090,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_work_facilitated_by_management": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_positive_relationships": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_special_attention_students": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_student_involvement_during_class": {
+        "type": "numeric",
+        "different_numeric_cells": 16343,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_teaching_methods_variety": {
+        "type": "numeric",
+        "different_numeric_cells": 19,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_opinion_on_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_class_behaviour": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_resource_variety": {
+        "type": "numeric",
+        "different_numeric_cells": 1628,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_good_work_by_non_teachers": {
+        "type": "numeric",
+        "different_numeric_cells": 4467,
+        "outside_tolerance": 0,
+        "max_abs_difference": 2.220446049250313e-16,
+        "missingness_differences": 0
+      },
+      "t_number_of_individual_training_topics": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_subjects_taught": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_satisfaction_job_and_school": {
+        "type": "numeric",
+        "different_numeric_cells": 7243,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_results_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      }
+    }
+  },
+  "final.csv": {
+    "reference_file": "final.csv",
+    "reference_sha256": "9ec9441279b302c60df6f04046734693efa3a52f65425c0e4c68b12ca43c96fe",
+    "regenerated_sha256": "aa7412f148c14c69fe40577e2fdec4ccf8a341bf065c742a97de4e2803664a05",
+    "byte_identical": false,
+    "reference_shape": [
+      80174,
+      153
+    ],
+    "regenerated_shape": [
+      80174,
+      153
+    ],
+    "same_shape": true,
+    "same_column_order": true,
+    "absolute_tolerance": 1e-12,
+    "numeric_cells_with_nonzero_roundoff": 170124,
+    "numeric_cells_outside_tolerance": 0,
+    "non_numeric_cells_different": 0,
+    "missingness_cells_different": 0,
+    "maximum_absolute_numeric_difference": 3.3306690738754696e-16,
+    "within_tolerance": true,
+    "column_results": {
+      "id_questionnaire": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "id_student_original": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "id_year": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "id_grade": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "id_class_group": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "id_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "id_student_16_19": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "id_school_16_19": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "score_MAT": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "level_MAT": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "score_LEN": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "level_LEN": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "score_ING": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "level_ING": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_gender": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_birth_year": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_is_living_with_mother": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_is_living_with_father": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_is_living_with_siblings": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_is_living_with_other_relatives": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_has_repeated": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_skips": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_homeworks_day_per_week": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_extent_of_teachers_affinity": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_birth_country": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_nazionality_country": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_computer_usage": {
+        "type": "numeric",
+        "different_numeric_cells": 10975,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_internet_usage": {
+        "type": "numeric",
+        "different_numeric_cells": 8383,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_work_with_teachers": {
+        "type": "numeric",
+        "different_numeric_cells": 700,
+        "outside_tolerance": 0,
+        "max_abs_difference": 2.220446049250313e-16,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_materials_in_class": {
+        "type": "numeric",
+        "different_numeric_cells": 13884,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_evaluations": {
+        "type": "numeric",
+        "different_numeric_cells": 14748,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_teacher_performance": {
+        "type": "numeric",
+        "different_numeric_cells": 420,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_class_env": {
+        "type": "numeric",
+        "different_numeric_cells": 8011,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_classmates_affinity": {
+        "type": "numeric",
+        "different_numeric_cells": 19243,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_school_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 3611,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_math_affinity": {
+        "type": "numeric",
+        "different_numeric_cells": 14,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_reading_affinity": {
+        "type": "numeric",
+        "different_numeric_cells": 5786,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "p_gender": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "p_number_of_abroad_students_country_no_spanish": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_abroad_students_country_spanish": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_teachers_1_education": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_mandatory_teachers_2_education": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_teachers_in_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_teachers_1_education_more_5_years": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_mandatory_teachers_2_education_more_5_years": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_percentage_of_teachers_changed_school_last_year": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_attitude_teacher_training_courses": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_random": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_subjects": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_other": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_satisfaction_students_results": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_expected_students_results": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_students_improvement_expectation": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_school_teacher_training_plan": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "p_school_teacher_training_plan_main_theme": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_years_of_teaching": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_years_in_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_years_as_principal": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_years_as_principal_in_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_class_hours_per_week": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_principlas_10_years": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_students": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_groups": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_preschool_students": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_preschool_groups": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_primary_students": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_primary_groups": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_agreement": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_factors_limiting_effectiveness": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_inconveniences": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_management": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_problems": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_groups_evaluated_grade": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_island": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "p_number_of_school_tech_resources": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_public_or_private": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "p_rate_4_grade_mandatory_2_education_students_different_nationality": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_rate_3_grade_mandatory_2_education_students_different_nationality": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_rate_6_grade_mandatory_2_education_students_different_nationality": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_respondent": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_number_of_people_in_household": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_mother_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_father_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_mother_education_level": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_father_education_level": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_mother_employment_status": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_father_employment_status": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_mother_place_of_birth": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_father_place_of_birth": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_student_place_of_birth": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_degree_of_years_in_spanish_education_system": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_language_spoken_at_home": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_degree_of_start_schooling_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_number_of_tech_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_extent_of_books_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_visits_in_school_by_mother": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_visits_in_school_by_father": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_has_been_recommended_school": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_number_of_homework_hours_a_week": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_parental_education_expectations": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_mother_occupation": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_father_occupation": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_number_of_children_in_household": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_type_of_family_unit": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_monthly_household_income": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_ESCS": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_books_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 13002,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_tech_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_see_adult_read": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_extent_of_interest_in_interview": {
+        "type": "numeric",
+        "different_numeric_cells": 4584,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_support_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 1032,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_parent_involved_in_school_activities": {
+        "type": "numeric",
+        "different_numeric_cells": 97,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "f_extent_of_family_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 2571,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.1102230246251565e-16,
+        "missingness_differences": 0
+      },
+      "f_extent_of_teacher_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 1,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.1102230246251565e-16,
+        "missingness_differences": 0
+      },
+      "t_gender": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "t_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_years_as_teacher": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_years_in_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_has_taught_same_group_last_two_years": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "t_number_of_students_in_group": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_students_disadvanteged_economic_situation": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_foreign_students_speaking_spanish": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_foreign_students_not_speaking_spanish": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_teaching_hours_per_week": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_average_explanation_time": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_degree_of_individual_training_incidence": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_seat_configuration": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_behaviour_problems_solution": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "t_number_of_meetings_with_families": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_is_enrolled_in_school_training_plan": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_training_hours_last_six_years": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_training_hours_ceu_offer": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_main_topic_of_pfc": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_evaluation_variety": {
+        "type": "numeric",
+        "different_numeric_cells": 9590,
+        "outside_tolerance": 0,
+        "max_abs_difference": 2.220446049250313e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_pfc_incidence": {
+        "type": "numeric",
+        "different_numeric_cells": 9400,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_work_hampered": {
+        "type": "numeric",
+        "different_numeric_cells": 282,
+        "outside_tolerance": 0,
+        "max_abs_difference": 2.220446049250313e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_family_interest": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_family_support": {
+        "type": "numeric",
+        "different_numeric_cells": 14090,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_work_facilitated_by_management": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_positive_relationships": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_special_attention_students": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_student_involvement_during_class": {
+        "type": "numeric",
+        "different_numeric_cells": 16343,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_teaching_methods_variety": {
+        "type": "numeric",
+        "different_numeric_cells": 19,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_opinion_on_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_class_behaviour": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_resource_variety": {
+        "type": "numeric",
+        "different_numeric_cells": 1628,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_good_work_by_non_teachers": {
+        "type": "numeric",
+        "different_numeric_cells": 4467,
+        "outside_tolerance": 0,
+        "max_abs_difference": 2.220446049250313e-16,
+        "missingness_differences": 0
+      },
+      "t_number_of_individual_training_topics": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_subjects_taught": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_satisfaction_job_and_school": {
+        "type": "numeric",
+        "different_numeric_cells": 7243,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_results_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      }
+    }
+  },
+  "benchmark_dataset.csv": {
+    "reference_file": "benchmark_dataset.csv",
+    "reference_sha256": "9ec9441279b302c60df6f04046734693efa3a52f65425c0e4c68b12ca43c96fe",
+    "regenerated_sha256": "aa7412f148c14c69fe40577e2fdec4ccf8a341bf065c742a97de4e2803664a05",
+    "byte_identical": false,
+    "reference_shape": [
+      80174,
+      153
+    ],
+    "regenerated_shape": [
+      80174,
+      153
+    ],
+    "same_shape": true,
+    "same_column_order": true,
+    "absolute_tolerance": 1e-12,
+    "numeric_cells_with_nonzero_roundoff": 170124,
+    "numeric_cells_outside_tolerance": 0,
+    "non_numeric_cells_different": 0,
+    "missingness_cells_different": 0,
+    "maximum_absolute_numeric_difference": 3.3306690738754696e-16,
+    "within_tolerance": true,
+    "column_results": {
+      "id_questionnaire": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "id_student_original": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "id_year": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "id_grade": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "id_class_group": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "id_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "id_student_16_19": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "id_school_16_19": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "score_MAT": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "level_MAT": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "score_LEN": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "level_LEN": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "score_ING": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "level_ING": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_gender": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_birth_year": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_is_living_with_mother": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_is_living_with_father": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_is_living_with_siblings": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_is_living_with_other_relatives": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_has_repeated": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_skips": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_homeworks_day_per_week": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_extent_of_teachers_affinity": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "s_birth_country": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_nazionality_country": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_computer_usage": {
+        "type": "numeric",
+        "different_numeric_cells": 10975,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_internet_usage": {
+        "type": "numeric",
+        "different_numeric_cells": 8383,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_work_with_teachers": {
+        "type": "numeric",
+        "different_numeric_cells": 700,
+        "outside_tolerance": 0,
+        "max_abs_difference": 2.220446049250313e-16,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_materials_in_class": {
+        "type": "numeric",
+        "different_numeric_cells": 13884,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "s_frequency_of_evaluations": {
+        "type": "numeric",
+        "different_numeric_cells": 14748,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_teacher_performance": {
+        "type": "numeric",
+        "different_numeric_cells": 420,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_class_env": {
+        "type": "numeric",
+        "different_numeric_cells": 8011,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_classmates_affinity": {
+        "type": "numeric",
+        "different_numeric_cells": 19243,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_school_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 3611,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_math_affinity": {
+        "type": "numeric",
+        "different_numeric_cells": 14,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "s_extent_of_reading_affinity": {
+        "type": "numeric",
+        "different_numeric_cells": 5786,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "p_gender": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "p_number_of_abroad_students_country_no_spanish": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_abroad_students_country_spanish": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_teachers_1_education": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_mandatory_teachers_2_education": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_teachers_in_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_teachers_1_education_more_5_years": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_mandatory_teachers_2_education_more_5_years": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_percentage_of_teachers_changed_school_last_year": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_attitude_teacher_training_courses": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_random": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_subjects": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_group_criteria_other": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_satisfaction_students_results": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_expected_students_results": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_students_improvement_expectation": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_school_teacher_training_plan": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "p_school_teacher_training_plan_main_theme": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_years_of_teaching": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_years_in_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_years_as_principal": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_years_as_principal_in_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_class_hours_per_week": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_principlas_10_years": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_students": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_groups": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_preschool_students": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_preschool_groups": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_primary_students": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_primary_groups": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_agreement": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_factors_limiting_effectiveness": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_inconveniences": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_management": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_problems": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_extent_of_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_number_of_groups_evaluated_grade": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_island": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "p_number_of_school_tech_resources": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_public_or_private": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "p_rate_4_grade_mandatory_2_education_students_different_nationality": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_rate_3_grade_mandatory_2_education_students_different_nationality": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "p_rate_6_grade_mandatory_2_education_students_different_nationality": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_respondent": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_number_of_people_in_household": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_mother_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_father_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_mother_education_level": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_father_education_level": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_mother_employment_status": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_father_employment_status": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_mother_place_of_birth": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_father_place_of_birth": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_student_place_of_birth": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_degree_of_years_in_spanish_education_system": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_language_spoken_at_home": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_degree_of_start_schooling_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_number_of_tech_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_extent_of_books_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_visits_in_school_by_mother": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_visits_in_school_by_father": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_has_been_recommended_school": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_number_of_homework_hours_a_week": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_parental_education_expectations": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_mother_occupation": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_father_occupation": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_number_of_children_in_household": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_type_of_family_unit": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_monthly_household_income": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "f_ESCS": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_books_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 13002,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_tech_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_see_adult_read": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "f_extent_of_interest_in_interview": {
+        "type": "numeric",
+        "different_numeric_cells": 4584,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_support_at_home": {
+        "type": "numeric",
+        "different_numeric_cells": 1032,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "f_frequency_of_parent_involved_in_school_activities": {
+        "type": "numeric",
+        "different_numeric_cells": 97,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "f_extent_of_family_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 2571,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.1102230246251565e-16,
+        "missingness_differences": 0
+      },
+      "f_extent_of_teacher_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 1,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.1102230246251565e-16,
+        "missingness_differences": 0
+      },
+      "t_gender": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "t_age": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_years_as_teacher": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_years_in_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_has_taught_same_group_last_two_years": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "t_number_of_students_in_group": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_students_disadvanteged_economic_situation": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_foreign_students_speaking_spanish": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_foreign_students_not_speaking_spanish": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_teaching_hours_per_week": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_average_explanation_time": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_degree_of_individual_training_incidence": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_seat_configuration": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_behaviour_problems_solution": {
+        "type": "non_numeric",
+        "different_cells": 0,
+        "missingness_differences": 0
+      },
+      "t_number_of_meetings_with_families": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_is_enrolled_in_school_training_plan": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_training_hours_last_six_years": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_training_hours_ceu_offer": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_main_topic_of_pfc": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_evaluation_variety": {
+        "type": "numeric",
+        "different_numeric_cells": 9590,
+        "outside_tolerance": 0,
+        "max_abs_difference": 2.220446049250313e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_pfc_incidence": {
+        "type": "numeric",
+        "different_numeric_cells": 9400,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_work_hampered": {
+        "type": "numeric",
+        "different_numeric_cells": 282,
+        "outside_tolerance": 0,
+        "max_abs_difference": 2.220446049250313e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_family_interest": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_family_support": {
+        "type": "numeric",
+        "different_numeric_cells": 14090,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_work_facilitated_by_management": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_positive_relationships": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_special_attention_students": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_student_involvement_during_class": {
+        "type": "numeric",
+        "different_numeric_cells": 16343,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_teaching_methods_variety": {
+        "type": "numeric",
+        "different_numeric_cells": 19,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_opinion_on_school": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_class_behaviour": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_resource_variety": {
+        "type": "numeric",
+        "different_numeric_cells": 1628,
+        "outside_tolerance": 0,
+        "max_abs_difference": 3.3306690738754696e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_good_work_by_non_teachers": {
+        "type": "numeric",
+        "different_numeric_cells": 4467,
+        "outside_tolerance": 0,
+        "max_abs_difference": 2.220446049250313e-16,
+        "missingness_differences": 0
+      },
+      "t_number_of_individual_training_topics": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_number_of_subjects_taught": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      },
+      "t_extent_of_satisfaction_job_and_school": {
+        "type": "numeric",
+        "different_numeric_cells": 7243,
+        "outside_tolerance": 0,
+        "max_abs_difference": 1.6653345369377348e-16,
+        "missingness_differences": 0
+      },
+      "t_extent_of_results_satisfaction": {
+        "type": "numeric",
+        "different_numeric_cells": 0,
+        "outside_tolerance": 0,
+        "max_abs_difference": 0.0,
+        "missingness_differences": 0
+      }
+    }
+  }
+}

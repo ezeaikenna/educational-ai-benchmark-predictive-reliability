@@ -1,0 +1,27 @@
+{
+  "reference_provided": true,
+  "metrics": {
+    "shape_equal": true,
+    "columns_equal": true,
+    "exact_equal": true,
+    "compared_rows": 45,
+    "ignored_columns": [
+      "fit_predict_seconds"
+    ]
+  },
+  "predictions": {
+    "shape_equal": true,
+    "columns_equal": true,
+    "exact_equal": true,
+    "compared_rows": 596106,
+    "ignored_columns": []
+  },
+  "subgroup_metrics": {
+    "shape_equal": true,
+    "columns_equal": true,
+    "exact_equal": true,
+    "compared_rows": 1431,
+    "ignored_columns": []
+  },
+  "all_scientific_outputs_match_reference": true
+}

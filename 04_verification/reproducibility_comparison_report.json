@@ -1,0 +1,271 @@
+{
+  "comparison_method": "Canonical record-key sorting, common-column alignment, exact value comparison; runtime excluded from model-metric comparison.",
+  "prepared_dataset_shape": [
+    80174,
+    153
+  ],
+  "model_fits_completed": 45,
+  "model_fits_expected": 45,
+  "all_model_fits_complete": true,
+  "regenerated_split_assignments_match_reference_manifest": true,
+  "comparison_results": {
+    "model_recorded result_metrics.csv": {
+      "reproduced_rows": 45,
+      "reference_rows": 45,
+      "reproduced_columns": [
+        "target",
+        "model",
+        "split",
+        "seed",
+        "n_train",
+        "n_test",
+        "n_train_students",
+        "n_test_students",
+        "n_features",
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "weighted_f1",
+        "fit_predict_seconds"
+      ],
+      "reference_columns": [
+        "target",
+        "model",
+        "split",
+        "seed",
+        "n_train",
+        "n_test",
+        "n_train_students",
+        "n_test_students",
+        "n_features",
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "weighted_f1",
+        "fit_predict_seconds"
+      ],
+      "comparison_columns": [
+        "target",
+        "model",
+        "split",
+        "seed",
+        "n_train",
+        "n_test",
+        "n_train_students",
+        "n_test_students",
+        "n_features",
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "weighted_f1"
+      ],
+      "sort_keys": [
+        "target",
+        "model",
+        "split"
+      ],
+      "exact_match_excluding_runtime": true,
+      "runtime_compared": false,
+      "runtime_varies_between_runs": true
+    },
+    "heldout_predictions_recorded result.csv": {
+      "reproduced_rows": 596106,
+      "reference_rows": 596106,
+      "reproduced_columns": [
+        "target",
+        "model",
+        "split",
+        "seed",
+        "source_row_index",
+        "student_id",
+        "y_true",
+        "y_pred",
+        "f_mother_education_level",
+        "f_father_education_level",
+        "f_student_place_of_birth",
+        "f_parental_education_expectations"
+      ],
+      "reference_columns": [
+        "target",
+        "model",
+        "split",
+        "seed",
+        "source_row_index",
+        "student_id",
+        "y_true",
+        "y_pred",
+        "f_mother_education_level",
+        "f_father_education_level",
+        "f_student_place_of_birth",
+        "f_parental_education_expectations"
+      ],
+      "comparison_columns": [
+        "target",
+        "model",
+        "split",
+        "seed",
+        "source_row_index",
+        "student_id",
+        "y_true",
+        "y_pred",
+        "f_mother_education_level",
+        "f_father_education_level",
+        "f_student_place_of_birth",
+        "f_parental_education_expectations"
+      ],
+      "sort_keys": [
+        "target",
+        "model",
+        "split",
+        "source_row_index",
+        "student_id"
+      ],
+      "exact_match_excluding_runtime": true
+    },
+    "group_performance_recorded result.csv": {
+      "reproduced_rows": 1431,
+      "reference_rows": 1431,
+      "reproduced_columns": [
+        "target",
+        "model",
+        "split",
+        "attribute",
+        "group",
+        "n",
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1"
+      ],
+      "reference_columns": [
+        "target",
+        "model",
+        "split",
+        "attribute",
+        "group",
+        "n",
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1"
+      ],
+      "comparison_columns": [
+        "target",
+        "model",
+        "split",
+        "attribute",
+        "group",
+        "n",
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1"
+      ],
+      "sort_keys": [
+        "target",
+        "model",
+        "split",
+        "attribute",
+        "group"
+      ],
+      "exact_match_excluding_runtime": true
+    },
+    "overall_metrics_summary.csv": {
+      "reproduced_rows": 9,
+      "reference_rows": 9,
+      "reproduced_columns": [
+        "target",
+        "model",
+        "accuracy_mean",
+        "accuracy_std",
+        "balanced_accuracy_mean",
+        "balanced_accuracy_std",
+        "macro_f1_mean",
+        "macro_f1_std",
+        "weighted_f1_mean",
+        "weighted_f1_std"
+      ],
+      "reference_columns": [
+        "target",
+        "model",
+        "accuracy_mean",
+        "accuracy_std",
+        "balanced_accuracy_mean",
+        "balanced_accuracy_std",
+        "macro_f1_mean",
+        "macro_f1_std",
+        "weighted_f1_mean",
+        "weighted_f1_std"
+      ],
+      "comparison_columns": [
+        "target",
+        "model",
+        "accuracy_mean",
+        "accuracy_std",
+        "balanced_accuracy_mean",
+        "balanced_accuracy_std",
+        "macro_f1_mean",
+        "macro_f1_std",
+        "weighted_f1_mean",
+        "weighted_f1_std"
+      ],
+      "sort_keys": [
+        "target",
+        "model"
+      ],
+      "exact_match_excluding_runtime": true
+    },
+    "split_manifest_recorded result.csv": {
+      "reproduced_rows": 15,
+      "reference_rows": 15,
+      "reproduced_columns": [
+        "target",
+        "split",
+        "seed",
+        "train_rows",
+        "test_rows",
+        "train_students",
+        "test_students",
+        "overlapping_students",
+        "target_rows"
+      ],
+      "reference_columns": [
+        "target",
+        "split",
+        "seed",
+        "train_rows",
+        "test_rows",
+        "train_students",
+        "test_students",
+        "overlapping_students",
+        "target_rows",
+        "assignment_source"
+      ],
+      "comparison_columns": [
+        "target",
+        "split",
+        "seed",
+        "train_rows",
+        "test_rows",
+        "train_students",
+        "test_students",
+        "overlapping_students",
+        "target_rows"
+      ],
+      "sort_keys": [
+        "target",
+        "split"
+      ],
+      "exact_match_excluding_runtime": true
+    }
+  },
+  "interpretation": [
+    "Prediction, subgroup, summary metric, per-split metric (excluding runtime), and split-manifest comparisons match after canonical sorting and column alignment.",
+    "The original false flags arose from row-order-sensitive dataframe comparisons; runtime measurements also vary and must not be used as a deterministic equality criterion.",
+    "This verifies the packaged preprocessing reconstruction, split assignments, and saved model outputs for this run. It does not independently establish statistical validity of bootstrap intervals or full raw-to-preprocessed regeneration from scratch."
+  ],
+  "prepared_dataset_byte_hash_matches": false,
+  "prepared_dataset_within_tolerance": true,
+  "archived_prepared_dataset_sha256": "9ec9441279b302c60df6f04046734693efa3a52f65425c0e4c68b12ca43c96fe",
+  "regenerated_prepared_dataset_sha256": "aa7412f148c14c69fe40577e2fdec4ccf8a341bf065c742a97de4e2803664a05",
+  "prepared_dataset_comparison_note": "The regenerated final dataset is not byte-identical to the archived reference; parsed values are equivalent within absolute tolerance 1e-12. The downstream model runner uses the regenerated final.csv and proceeds after this tolerance comparison.",
+  "verification_status": "PASS_WITH_SCOPED_LIMITATIONS",
+  "terminology_note": "In this report, reproduced_* refers to outputs generated in the documented reproduction run; reference_* refers to the archived comparison outputs. Values and comparison outcomes are unchanged."
+}

@@ -1,0 +1,26 @@
+{
+  "merged.csv": {
+    "source_relative_path": "raw_data/pre_processed/merged.csv",
+    "snapshot_path": "02_preprocessing_reconstruction/reference_snapshots/merged.csv",
+    "bytes": 57688188,
+    "sha256": "408f3d675c5b1be759c3052e18545342b9777badbfc1c6df510c6c8433205550"
+  },
+  "normalized.csv": {
+    "source_relative_path": "raw_data/pre_processed/normalized.csv",
+    "snapshot_path": "02_preprocessing_reconstruction/reference_snapshots/normalized.csv",
+    "bytes": 74164673,
+    "sha256": "bfccf24a7df2cf1c7fcb60df9487c5d8b5d5e4d1a948d4b8dd1bc52f7890b3e7"
+  },
+  "final.csv": {
+    "source_relative_path": "raw_data/pre_processed/final.csv",
+    "snapshot_path": "02_preprocessing_reconstruction/reference_snapshots/final.csv",
+    "bytes": 75602953,
+    "sha256": "9ec9441279b302c60df6f04046734693efa3a52f65425c0e4c68b12ca43c96fe"
+  },
+  "benchmark_dataset.csv": {
+    "source_relative_path": "benchmark/dataset.csv",
+    "snapshot_path": "02_preprocessing_reconstruction/reference_snapshots/benchmark_dataset.csv",
+    "bytes": 75602953,
+    "sha256": "9ec9441279b302c60df6f04046734693efa3a52f65425c0e4c68b12ca43c96fe"
+  }
+}

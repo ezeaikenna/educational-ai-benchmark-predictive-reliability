@@ -1,0 +1,190 @@
+{
+  "snapshot_name": "upstream_benchmark_source_v4",
+  "snapshot_origin": "The students-dataset source payload extracted in the archived source-evidence package; the archived source directory was extracted without modifying its source files.",
+  "source_dataset_record": "https://doi.org/10.5281/zenodo.17592007",
+  "source_dataset_version": "Version 4, as identified in the associated dataset citation and archive context.",
+  "evidence_archive_sha256": "e4df84d88301551f67532fdb3fd9bd7297021147a84f3d9dc788ececefa11153",
+  "upstream_code_locations_reported_by_source_records": [
+    "https://github.com/aequitas-aod/ull-dataset-preprocessing",
+    "https://github.com/aequitas-aod/Unfair-Inequality-Education",
+    "https://github.com/aequitas-aod/experiment-ull-dataset-preprocessing"
+  ],
+  "commit_pin": "Not established. The extracted source snapshot is traceable to the archived Zenodo source payload, but no verified Git commit SHA is claimed.",
+  "license": "Apache License 2.0, copied from the source payload. Preserve this license and the original notices for these third-party files.",
+  "files": [
+    {
+      "path": "Dockerfile",
+      "size_bytes": 384,
+      "sha256": "2a2abe7fd38e69a8a98d49e931b324ac8967226fc20307e0b6b7264550d8307d"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 11558,
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 1869,
+      "sha256": "a291b9d5b6f7122db465e83087a70fabe0c544aaa1a0f1024cba1014b45364f3"
+    },
+    {
+      "path": "benchmark/__init__.py",
+      "size_bytes": 62,
+      "sha256": "6fbe54cdbc0f8000e3390be366f0feba0051393b213d1ee120f33428618336fd"
+    },
+    {
+      "path": "raw_data/__init__.py",
+      "size_bytes": 62,
+      "sha256": "6fbe54cdbc0f8000e3390be366f0feba0051393b213d1ee120f33428618336fd"
+    },
+    {
+      "path": "raw_data/pre_processed/__init__.py",
+      "size_bytes": 62,
+      "sha256": "6fbe54cdbc0f8000e3390be366f0feba0051393b213d1ee120f33428618336fd"
+    },
+    {
+      "path": "raw_data/split/__init__.py",
+      "size_bytes": 62,
+      "sha256": "6fbe54cdbc0f8000e3390be366f0feba0051393b213d1ee120f33428618336fd"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 71,
+      "sha256": "5853587ae2f972e00bfef59886a0a087e1ece447f17093c361e5bfe777528172"
+    },
+    {
+      "path": "res/__init__.py",
+      "size_bytes": 62,
+      "sha256": "6fbe54cdbc0f8000e3390be366f0feba0051393b213d1ee120f33428618336fd"
+    },
+    {
+      "path": "src/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/bias_preservation.py",
+      "size_bytes": 36577,
+      "sha256": "886dc515205e897399f7651f5f6a249bd77530b78ab9a4add5c0124d519ab3ac"
+    },
+    {
+      "path": "src/features_mutual_information.py",
+      "size_bytes": 4667,
+      "sha256": "f1aa82949fa2f184c871497c0ae86e3b92414df7a7f57db58585fe000499070a"
+    },
+    {
+      "path": "src/pre_processing.py",
+      "size_bytes": 8286,
+      "sha256": "509febb6d1f440cac664b5aceee87d699a5af73cb8f64d8875bde44ebf755f5a"
+    },
+    {
+      "path": "src/pre_processing/__init__.py",
+      "size_bytes": 4290,
+      "sha256": "f95644d2b5fa3713d2ec1fe89c57e70b52e2a8ea5e0725e9c9d21482adf362f8"
+    },
+    {
+      "path": "src/pre_processing/family_questionnaire.py",
+      "size_bytes": 12763,
+      "sha256": "0902a51d244a9442e24e944cf3510676aa5a696a847326332f88f5ee94877cea"
+    },
+    {
+      "path": "src/pre_processing/macros.py",
+      "size_bytes": 14720,
+      "sha256": "ec98b5303d3c7056b99d821b56d94ab72be2e21c21a4902fd9aa41302b3d939f"
+    },
+    {
+      "path": "src/pre_processing/notebooks/family_questionnaire.ipynb",
+      "size_bytes": 77368,
+      "sha256": "6ef692e8da80fa34e42886d84a97a4112e58726a4ac7f6172297966b3a2128d7"
+    },
+    {
+      "path": "src/pre_processing/notebooks/family_questionnaire_missing.ipynb",
+      "size_bytes": 262970,
+      "sha256": "ca99bb88d52cbce35e17b55aab329078cae5a483d7699fa25a522f0a93b6db9e"
+    },
+    {
+      "path": "src/pre_processing/notebooks/main.ipynb",
+      "size_bytes": 169093,
+      "sha256": "a9e0e2adc845b65d9da59cae6e55e068548e41b61f53e1656a14a80910010dc4"
+    },
+    {
+      "path": "src/pre_processing/notebooks/old_student_questionnaire.ipynb",
+      "size_bytes": 47527,
+      "sha256": "d8d7edc1fad68a363001e3226f475324b3a2cb40a2d5624fa38c4e13e7b1b4b0"
+    },
+    {
+      "path": "src/pre_processing/notebooks/principal_questionnaire_missing.ipynb",
+      "size_bytes": 339535,
+      "sha256": "b361adbdd4f6d9c03cd7dfb4668de239b01996c7691026b4a9cd7984e80b9233"
+    },
+    {
+      "path": "src/pre_processing/notebooks/student_questionnaire.ipynb",
+      "size_bytes": 797212,
+      "sha256": "2d0f64c0dfb5bdc737111dc282bc92768c83519f86f6927d7beafed2e6f98267"
+    },
+    {
+      "path": "src/pre_processing/notebooks/task_prediction.ipynb",
+      "size_bytes": 89613,
+      "sha256": "b0a39888c1b3ef665dfcd6433cf7db0c929e5a3ad250a45aeac9ac6343a8741e"
+    },
+    {
+      "path": "src/pre_processing/notebooks/teacher_questionnaire.ipynb",
+      "size_bytes": 697684,
+      "sha256": "4473b487b6c01eae365a128b2f7392288803e844d926f9c4cf83b74dc75008df"
+    },
+    {
+      "path": "src/pre_processing/notebooks/teacher_questionnaire_missing.ipynb",
+      "size_bytes": 45278,
+      "sha256": "f008e28be7a3404bc16794a4797521073eb2c902afab5426ce62ffde01969d98"
+    },
+    {
+      "path": "src/pre_processing/principal_questionnaire.py",
+      "size_bytes": 18151,
+      "sha256": "a84ab44145bf489a691da7f33973a71ce30fae448e7aa004186f751a1e4027e1"
+    },
+    {
+      "path": "src/pre_processing/student_questionnaire.py",
+      "size_bytes": 17015,
+      "sha256": "59e48d71523206ab73709fefdd9bf7a4be24ccc97abcfd301f10f2c6f3861501"
+    },
+    {
+      "path": "src/pre_processing/teacher_questionnaire.py",
+      "size_bytes": 6997,
+      "sha256": "36db84ef3b1b4d78d40a58db34a02a3cb245bca7aa91cafcfe4bd8b5ee575c85"
+    },
+    {
+      "path": "src/pre_processing/utils.py",
+      "size_bytes": 4369,
+      "sha256": "728e3cc584b3057d88d7f76133035b11931c4de39fa827f30f1b910b5139ec5a"
+    },
+    {
+      "path": "src/split.py",
+      "size_bytes": 1089,
+      "sha256": "a3f6efacdfdc97ade68c11bd2145c5d12e6edc114530d841a4992415e12706b1"
+    },
+    {
+      "path": "src/stats/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/stats/missing_values_stats.ipynb",
+      "size_bytes": 37405,
+      "sha256": "fd095bb401b2c478c56603df890925c2f61615d5578c885e16c4d7e7c3da2d24"
+    },
+    {
+      "path": "src/stats/missing_values_stats.py",
+      "size_bytes": 1966,
+      "sha256": "af2b825ecbd81678761ea545f1b93c3d8edeb55f2d29e253fe22f416674c09b0"
+    }
+  ],
+  "included_package_scaffolding": [
+    "raw_data/__init__.py",
+    "raw_data/pre_processed/__init__.py",
+    "raw_data/split/__init__.py",
+    "res/__init__.py",
+    "benchmark/__init__.py"
+  ],
+  "notes": "The first-party preprocessing reconstruction script is maintained separately under 02_preprocessing_reconstruction/ and is not part of this third-party source snapshot.",
+  "evidence_archive_sha256_description": "SHA-256 of the archived source-payload evidence used to preserve this snapshot; not the checksum of the separately downloadable source dataset archive."
+}

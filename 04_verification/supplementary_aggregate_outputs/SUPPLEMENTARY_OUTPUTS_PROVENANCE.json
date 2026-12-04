@@ -1,0 +1,108 @@
+{
+  "purpose": "Provenance and release-scope record for supplementary outputs supplied by the study author.",
+  "source_archives": [
+    {
+      "filename": "step7b_sensitive_exclusion_corrected_v2(1).zip",
+      "sha256": "e42901a15579a7c0b91bb4c7977cd8bb16abbca27cafeede121824885d2865e7",
+      "integrity": "ZIP integrity test passed",
+      "included_aggregate_files": [
+        "disparity_summary.csv",
+        "paired_performance_differences.csv",
+        "paired_performance_summary.csv",
+        "target_specific_feature_counts.csv"
+      ],
+      "excluded_record_level_files": [
+        {
+          "filename": "heldout_predictions_by_record.csv",
+          "rows": 596106,
+          "reason": "Contains student_id, source_row_index and sensitive-attribute values at record level."
+        },
+        {
+          "filename": "split_assignments_by_record.csv",
+          "rows": 992085,
+          "reason": "Contains student_id and source_row_index at record level."
+        }
+      ],
+      "other_omissions": [
+        {
+          "filename": "class_rates_by_group_split.csv",
+          "reason": "Contains small class-support cells within subgroup/split combinations; withheld to avoid releasing sparse-cell detail."
+        },
+        {
+          "filename": "reconstructed_missing_subgroup_rows.csv",
+          "reason": "Contains subgroup rows with n below the documented minimum subgroup size of 50."
+        },
+        {
+          "filename": "configuration.json",
+          "reason": "Configuration information is represented in the main package documentation and configuration file."
+        },
+        {
+          "filename": "split_manifest.csv",
+          "reason": "Split-level aggregate information is already represented in the main package."
+        }
+      ]
+    },
+    {
+      "filename": "step7b_resumable_reproduction_outputs.zip",
+      "sha256": "79add71701feb60afa96371948ef6ee1a180fd6b7635194fa43d0d58f414511c",
+      "integrity": "ZIP integrity test passed",
+      "included_aggregate_files": [],
+      "excluded_record_level_files": [
+        {
+          "filename": "heldout_predictions_recorded result.csv",
+          "rows": 596106,
+          "reason": "Contains record-level held-out prediction data and persistent linkage fields."
+        }
+      ],
+      "other_omissions": [
+        {
+          "filename": "run_log.json",
+          "reason": "Contains machine-specific paths and execution-specific information; the scientific configuration is documented in the deposit."
+        },
+        {
+          "filename": "run_status.json",
+          "reason": "Operational status file; not required as a scientific result."
+        },
+        {
+          "filename": "split_manifest_recorded result.csv",
+          "reason": "Aggregate split information is already represented in the main package."
+        },
+        {
+          "filename": "model_recorded result_metrics.csv",
+          "reason": "The corresponding aggregate model metrics are already represented in the main package."
+        },
+        {
+          "filename": "group_performance_recorded result.csv",
+          "reason": "The corresponding aggregate subgroup metrics are already represented in the main package."
+        },
+        {
+          "filename": "overall_metrics_summary.csv",
+          "reason": "Already represented in the main package."
+        },
+        {
+          "filename": "accuracy_gap_summary.csv",
+          "reason": "Substantively represented by disparity_summary.csv included from the companion archive."
+        }
+      ]
+    }
+  ],
+  "release_policy": "Only aggregate tables without record-level identifiers or sparse subgroup/class cells are redistributed. The two supplied source archives are not embedded in this public deposit. Their exact SHA-256 hashes and request conditions are documented in ../SUPPLEMENTARY_INPUTS_AND_ACCESS.md.",
+  "included_files": [
+    {
+      "path": "04_verification/supplementary_aggregate_outputs/disparity_summary.csv",
+      "sha256": "2e9d0ccb7dd1a929ba6ca37a3c18aafd64716ae3538fbb3def86d7dbbaad1e94"
+    },
+    {
+      "path": "04_verification/supplementary_aggregate_outputs/paired_performance_differences.csv",
+      "sha256": "aa81226845a9697731684953bfa0b8df69c19e3fe68df3bf9db7a172aaf29c7a"
+    },
+    {
+      "path": "04_verification/supplementary_aggregate_outputs/paired_performance_summary.csv",
+      "sha256": "aea2988844eeccc0ee86242edf9c7bb72db76185b0cf26cde24596940948d9b3"
+    },
+    {
+      "path": "04_verification/supplementary_aggregate_outputs/target_specific_feature_counts.csv",
+      "sha256": "f6883d7298037b4fb6e98890a7d7282955241dcdb77ed767f3a86087e00d2d2b"
+    }
+  ]
+}

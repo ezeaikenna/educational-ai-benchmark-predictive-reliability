@@ -1,0 +1,22 @@
+{
+  "reference_path": "students-dataset/benchmark/dataset.csv (preserved before preprocessing)",
+  "rebuilt_path": "students-dataset/raw_data/pre_processed/final.csv",
+  "reference_shape": [
+    80174,
+    153
+  ],
+  "rebuilt_shape": [
+    80174,
+    153
+  ],
+  "same_shape": true,
+  "same_column_order": true,
+  "tolerance": 1e-12,
+  "within_tolerance": true,
+  "numeric_cells_with_nonzero_roundoff": 170124,
+  "max_absolute_numeric_difference": 3.3306690738754696e-16,
+  "columns_with_differences_outside_tolerance": [],
+  "sha256_matches": false,
+  "reference_sha256": "9ec9441279b302c60df6f04046734693efa3a52f65425c0e4c68b12ca43c96fe",
+  "rebuilt_sha256": "aa7412f148c14c69fe40577e2fdec4ccf8a341bf065c742a97de4e2803664a05"
+}
