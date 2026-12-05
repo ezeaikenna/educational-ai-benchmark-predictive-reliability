@@ -52,3 +52,7 @@ From the release root, run:
 ```bash
 python tools/verify_checksums.py --manifest both
 ```
+
+## Important distinction: original implementation metrics
+
+The near-perfect metrics preserved under `01_original_implementation/` are in-sample resubstitution results from the original implementation, not held-out or cross-validated performance. They must not be interpreted as estimates of generalisation to unseen students. See `01_original_implementation/README.md` and `MODEL_REPRODUCTION_RESULTS.md` for the evaluation details and distinction from the student-grouped reconstruction.
